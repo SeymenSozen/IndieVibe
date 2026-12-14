@@ -1,4 +1,4 @@
-package com.indievibe
+package com.indieVibe
 
 import android.app.Application
 import com.facebook.react.PackageList

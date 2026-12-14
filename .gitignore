@@ -78,3 +78,7 @@ yarn-error.log
 .env.*
 !.env.example
 .vscode/
+# Firebase config (gizli tutulacak)
+android/app/google-services.json
+ios/IndieVibe/GoogleService-Info.plist
+ios/GoogleService-Info.plist
